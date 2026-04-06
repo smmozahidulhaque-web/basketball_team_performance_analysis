@@ -16,7 +16,7 @@ Visualization using heatmaps and distribution plots
 
 The goal of the analysis is to evaluate whether player scoring performance significantly impacts team win percentage and to identify which performance metrics contribute most to team success.
 
-📌 Skills Demonstrated (important for recruiters)
+📌 Skills Demonstrated 
 
 Add this section:
 
